@@ -374,9 +374,9 @@ dependencies = [
 
 [[package]]
 name = "epserde"
-version = "0.13.2"
+version = "0.13.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d6cd9f3212ce43e7b594a974c6e8cef4e11c6473d76b7b97cb01c239130789eb"
+checksum = "609628b89f62ea9fb9ba5a9482fd1a350fae516131c8309bedc72e0f4853dada"
 dependencies = [
  "aliasable",
  "anyhow",
@@ -392,9 +392,9 @@ dependencies = [
 
 [[package]]
 name = "epserde-derive"
-version = "0.13.2"
+version = "0.13.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d73e3083270b2ff144c990e26580374fdfd512f61dd5a12da9b5bd749a7585e0"
+checksum = "a63485043fc8d1a19b4716e4937a9ea2e7d0c91d32b041c969af93894ddd6ec3"
 dependencies = [
  "proc-macro2",
  "quote",
