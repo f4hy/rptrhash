@@ -21,7 +21,7 @@ extension-module = ["pyo3/extension-module"]
 [dependencies]
 # abi3-py311 builds against the stable ABI (matches requires-python in
 # pyproject.toml): one wheel per platform covers every Python >= 3.11.
-pyo3 = { version = "0.29", features = ["abi3-py311"] }
+pyo3 = { version = "0.30", features = ["abi3-py311"] }
 ptr_hash = { version = "=2.1.5", default-features = false, features = ["rayon", "cacheline-ef", "epserde"] }
 cacheline-ef = "2.0"
 epserde = "0.13"
